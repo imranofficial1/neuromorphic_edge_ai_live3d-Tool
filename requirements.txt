@@ -1,0 +1,10 @@
+streamlit>=1.18
+pandas
+numpy
+plotly
+folium
+streamlit-folium
+Pillow
+googletrans==4.0.0-rc1
+transformers
+torch
